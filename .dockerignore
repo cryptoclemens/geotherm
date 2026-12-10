@@ -1,0 +1,6 @@
+# Host-Artefakte nicht ins Image kopieren: `COPY . .` ueberschrieb sonst die frisch
+# installierten node_modules mit denen des Servers (10.12.2026: Next 16.2.3 statt 16.5.1 im Image).
+node_modules
+.next
+.git
+coverage
